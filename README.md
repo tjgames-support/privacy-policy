@@ -1,7 +1,7 @@
-Privacy Policy – GRIDX: Avoid the Bomb
+Privacy Policy – DEFUZD
 
 Last updated: June 1, 2026
-GRIDX: Avoid the Bomb (“the App”) is developed by TJ Games. This Privacy Policy explains how we handle information.
+DEFUZD (“the App”) is developed by TJ Games. This Privacy Policy explains how we handle information.
 Data Collection
 The App itself does not collect personal data. However, third-party services used in the App may collect data:
 Advertising (Google AdMob)
